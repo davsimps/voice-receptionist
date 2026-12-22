@@ -40,3 +40,5 @@ Built with Claude Code and Cursor.
 ## Status
 
 A portfolio demo since Luda wound down in December 2026.
+
+[davsimps.com](https://davsimps.com) · [LinkedIn](https://linkedin.com/in/davsimps)
