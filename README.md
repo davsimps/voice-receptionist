@@ -2,7 +2,7 @@
 
 An AI receptionist that answers phone calls for small businesses. It speaks with callers in a natural voice, collects their details, and books, reschedules or cancels appointments.
 
-I built it in 2026 for Luda, the company I co-founded, as one of our first products.
+I built it in 2026 for Luda, the company I co-founded, as one of our first products. I taught myself to build it using Claude Code and Cursor.
 
 The code is private. This repo is a walkthrough of what it does and how it's built. Demo available on request.
 
