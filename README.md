@@ -32,10 +32,10 @@ Built with Claude Code and Cursor.
 
 ## What I learned
 
-- **Speed shapes everything on a phone call.** Every step adds delay, and callers notice pauses quickly, so response time drove my model and provider choices.
-- **Know when to stop building it yourself.** I first built the live audio streaming and interruption handling by hand, then moved both to Twilio ConversationRelay.
-- **Language models don't always follow the format.** Claude sometimes mixed spoken text with the instructions meant for the system, so the app has to separate them before anything is said aloud.
-- **Selling AI to small businesses is a trust problem.** The harder part was convincing owners to let it answer their customers.
+- **Speed shapes everything on a phone call.** Every step can add a delay, and callers will notice pauses quickly, so response time drove my model and provider choices.
+- **Know when to stop building it yourself.** I first built the live audio streaming and interruption handling manually, then decided to use Twilio ConversationRelay for both.
+- **Language models don't always follow the format.** Claude sometimes mixed spoken text with the instructions meant for the system, so the app has to be taught to separate them and get tested before anything is said aloud.
+- **Selling AI to small businesses is a trust problem.** The hardest part was convincing business owners to let it speak to their customers.
 
 ## Status
 
