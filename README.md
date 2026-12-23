@@ -22,7 +22,7 @@ https://github.com/user-attachments/assets/80db8b63-4183-485b-a933-f1543b4b64c6
 2. **Live audio** is handled by Twilio ConversationRelay, with Deepgram for speech to text and ElevenLabs for the voice.
 3. **The reply:** Claude decides what to say, or triggers an action such as checking a time.
 4. **Actions** run through n8n workflows connected to Google Calendar.
-5. **After the call,** Claude writes a summary, and the call record is saved to Supabase.
+5. **After the call,** Claude writes a summary, and the call recording is saved in Supabase.
 
 ## Stack
 
